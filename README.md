@@ -7,7 +7,6 @@ instruction fetch, decode, execute, and write-back within a single clock cycle.
 The processor is intentionally simplified to focus on datapath design, control logic,
 and RTL-level understanding of CPU operation.
 
----
 
 ## Project Objectives
 The objectives of this project are:
@@ -18,7 +17,6 @@ The objectives of this project are:
 - Understand interaction between control unit, register file, and datapath
 - Verify processor functionality through simulation and testbench
 
----
 
 ## Supported Instructions
 The processor supports the following MIPS-style operations:
@@ -29,13 +27,10 @@ The processor supports the following MIPS-style operations:
 
 All results are written back to the ACC (Accumulator) register.
 
----
-
 ## Processor Architecture
 The processor follows a single-cycle architecture, meaning each instruction is completed
 in one clock cycle. The datapath includes instruction fetch, decode, execution, and write-back.
 
----
 
 ## Key Components
 
@@ -66,7 +61,10 @@ in one clock cycle. The datapath includes instruction fetch, decode, execution, 
    Simulates processor execution, initializes registers, controls the program counter,
    and verifies correct behavior using waveform analysis.
 
----
+
+## Screenshots
+## Data Path
+<p align="center"> <img src="docs/rtl_diagrams/data_path_rtl.png" width="800"> </p>
 
 ## Execution Flow
 
@@ -76,7 +74,6 @@ in one clock cycle. The datapath includes instruction fetch, decode, execution, 
 4. ALU performs the selected operation
 5. Result is written back to the ACC register
 
----
 
 ## Tools and Technologies Used
 
@@ -85,7 +82,6 @@ in one clock cycle. The datapath includes instruction fetch, decode, execution, 
 - MARS MIPS Simulator (for instruction reference)
 - GTKWave (for waveform analysis)
 
----
 
 ## Testing and Verification
 The processor is verified using a dedicated testbench that:
@@ -96,7 +92,6 @@ The processor is verified using a dedicated testbench that:
 
 Waveform analysis confirms correct instruction execution and data flow.
 
----
 
 ## Project Scope and Limitations
 This implementation is a simplified educational model and does not include:
@@ -104,8 +99,6 @@ This implementation is a simplified educational model and does not include:
 - Immediate operands
 - Pipeline stages
 - Hazard detection or forwarding
-
----
 
 ## Future Enhancements
 Possible future improvements include:
@@ -115,12 +108,9 @@ Possible future improvements include:
 - Expanding the register file
 - Improving instruction decoding logic
 
----
 
 ## Authors
 Muzamil Rehman  
-
----
 
 ## Course
 Computer Organization and Assembly Language (COAL)
